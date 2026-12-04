@@ -27,7 +27,10 @@ These tools help small nonprofits get started. They don't replace professional h
 - **Not legal advice.** The policies and forms are starting templates. Have a lawyer check them against the laws that apply to you, such as your state's breach notification rules, and have your board approve them before you use them.
 - **Not a guarantee of security.** No tool can prevent every incident. Your organization is responsible for how it uses these tools and for its own security decisions.
 
-Each tool's README and Terms of Use give the full details.
+Each tool has its own Terms of Use, which apply when you use it:
+
+- [Nonprofit Policy Builder Terms of Use](https://github.com/SBecraft/nonprofit-policy-builder#terms-of-use)
+- [Nonprofit Cyber Report Terms of Use](https://github.com/SBecraft/nonprofit-cyber-report#terms-of-use)
 
 ## License
 
