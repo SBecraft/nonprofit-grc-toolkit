@@ -11,25 +11,12 @@ All tools are mapped to the **CIS Critical Security Controls v8.1 (Implementatio
 | [Nonprofit&nbsp;Policy&nbsp;Builder](https://github.com/SBecraft/nonprofit-policy-builder) | Security policies for nonprofits, made simple: answer a few questions and get policies and forms tailored to your organization. |
 | [Nonprofit&nbsp;Cyber&nbsp;Report](https://github.com/SBecraft/nonprofit-cyber-report) | Board-level cyber risk reporting for nonprofits: turn technical security findings into a plain-language risk report for your board. |
 
-## Getting Started
+## Using the tools
 
-Clone the toolkit with all tools included:
+Each tool is free to use. No sign-up or login.
 
-```bash
-git clone --recurse-submodules https://github.com/SBecraft/nonprofit-grc-toolkit.git
-```
-
-Already cloned without submodules?
-
-```bash
-git submodule update --init --recursive
-```
-
-Pull the latest version of every tool:
-
-```bash
-git submodule update --remote --merge
-```
+- **Nonprofit Policy Builder:** use it online at https://nonprofit-policy-builder.pages.dev, or [download the app](https://github.com/SBecraft/nonprofit-policy-builder#download-the-app) to run on your own computer.
+- **Nonprofit Cyber Report:** see the [Quick start](https://github.com/SBecraft/nonprofit-cyber-report#quick-start) to run it on your own computer. A live site is coming soon.
 
 ## License
 
