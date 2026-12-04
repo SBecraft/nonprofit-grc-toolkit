@@ -30,3 +30,12 @@ Pull the latest version of every tool:
 ```bash
 git submodule update --remote --merge
 ```
+
+## License
+
+Copyright © 2026 SBecraft. All rights reserved. See [LICENSE](LICENSE).
+
+Each tool is covered by its own license. See the LICENSE file in each tool's repository:
+
+- [Nonprofit Policy Builder License](https://github.com/SBecraft/nonprofit-policy-builder/blob/main/LICENSE)
+- [Nonprofit Cyber Report License](https://github.com/SBecraft/nonprofit-cyber-report/blob/main/LICENSE)
