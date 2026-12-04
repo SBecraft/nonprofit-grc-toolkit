@@ -1,0 +1,6 @@
+[submodule "nonprofit-policy-builder"]
+	path = nonprofit-policy-builder
+	url = https://github.com/SBecraft/nonprofit-policy-builder.git
+[submodule "nonprofit-cyber-report"]
+	path = nonprofit-cyber-report
+	url = https://github.com/SBecraft/nonprofit-cyber-report.git
