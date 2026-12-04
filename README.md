@@ -18,6 +18,17 @@ Each tool is free to use. No sign-up or login.
 - **Nonprofit Policy Builder:** use it online at https://nonprofit-policy-builder.pages.dev, or [download the app](https://github.com/SBecraft/nonprofit-policy-builder#download-the-app) to run on your own computer.
 - **Nonprofit Cyber Report:** see the [Quick start](https://github.com/SBecraft/nonprofit-cyber-report#quick-start) to run it on your own computer. A live site is coming soon.
 
+## Important limits
+
+These tools help small nonprofits get started. They don't replace professional help.
+
+- **Not compliance or certification.** The CIS Controls and NIST CSF mappings show alignment only. Using these tools doesn't make your organization compliant with any law, regulation, framework or contract, or certify it against any standard.
+- **Not an audit.** Risk ratings come from your own self-assessment. They are not an audit opinion or a security assessment by a qualified professional.
+- **Not legal advice.** The policies and forms are starting templates. Have a lawyer check them against the laws that apply to you, such as your state's breach notification rules, and have your board approve them before you use them.
+- **Not a guarantee of security.** No tool can prevent every incident. Your organization is responsible for how it uses these tools and for its own security decisions.
+
+Each tool's README and Terms of Use give the full details.
+
 ## License
 
 Copyright © 2026 SBecraft. All rights reserved. See [LICENSE](LICENSE).
