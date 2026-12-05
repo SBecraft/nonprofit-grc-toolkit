@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a problem with Nonprofit Policy Builder
+    url: https://github.com/SBecraft/nonprofit-policy-builder/issues/new/choose
+    about: Something not working in the Policy Builder? Report it in its own repository.
+  - name: Report a problem with Nonprofit Cyber Report
+    url: https://github.com/SBecraft/nonprofit-cyber-report/issues/new/choose
+    about: Something not working in the Cyber Report? Report it in its own repository.
+  - name: Report a security flaw in Nonprofit Policy Builder
+    url: https://github.com/SBecraft/nonprofit-policy-builder/security/advisories/new
+    about: Please report security problems privately, not in a public issue.
+  - name: Report a security flaw in Nonprofit Cyber Report
+    url: https://github.com/SBecraft/nonprofit-cyber-report/security/advisories/new
+    about: Please report security problems privately, not in a public issue.
