@@ -23,7 +23,7 @@ All tools are mapped to the **CIS Critical Security Controls v8.1 (Implementatio
 Each tool is free to use. No sign-up or login.
 
 - **Nonprofit Policy Builder:** use it online at https://nonprofit-policy-builder.pages.dev, or [download the app](https://github.com/SBecraft/nonprofit-policy-builder#download-the-app) to run on your own computer.
-- **Nonprofit Cyber Report:** see the [Quick start](https://github.com/SBecraft/nonprofit-cyber-report#quick-start) to run it on your own computer. A live site is coming soon.
+- **Nonprofit Cyber Report:** use it online at https://nonprofit-cyber-report.pages.dev, or [download the app](https://github.com/SBecraft/nonprofit-cyber-report#download-the-app) to run on your own computer.
 
 ## Free and low-cost help for nonprofits
 
