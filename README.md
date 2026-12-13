@@ -11,6 +11,12 @@ All tools are mapped to the **CIS Critical Security Controls v8.1 (Implementatio
 | [Nonprofit&nbsp;Policy&nbsp;Builder](https://github.com/SBecraft/nonprofit-policy-builder) | Security policies for nonprofits, made simple: answer a few questions and get policies and forms tailored to your organization. |
 | [Nonprofit&nbsp;Cyber&nbsp;Report](https://github.com/SBecraft/nonprofit-cyber-report) | Board-level cyber risk reporting for nonprofits: turn technical security findings into a plain-language risk report for your board. |
 
+## Contents
+
+- [Using the tools](#using-the-tools)
+- [Important limits](#important-limits)
+- [License](#license)
+
 ## Using the tools
 
 Each tool is free to use. No sign-up or login.
