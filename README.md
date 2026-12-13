@@ -14,6 +14,7 @@ All tools are mapped to the **CIS Critical Security Controls v8.1 (Implementatio
 ## Contents
 
 - [Using the tools](#using-the-tools)
+- [Free and low-cost help for nonprofits](#free-and-low-cost-help-for-nonprofits)
 - [Important limits](#important-limits)
 - [License](#license)
 
@@ -23,6 +24,16 @@ Each tool is free to use. No sign-up or login.
 
 - **Nonprofit Policy Builder:** use it online at https://nonprofit-policy-builder.pages.dev, or [download the app](https://github.com/SBecraft/nonprofit-policy-builder#download-the-app) to run on your own computer.
 - **Nonprofit Cyber Report:** see the [Quick start](https://github.com/SBecraft/nonprofit-cyber-report#quick-start) to run it on your own computer. A live site is coming soon.
+
+## Free and low-cost help for nonprofits
+
+Many of the actions these tools recommend can be done free or at a discount through these programs. Programs and eligibility change, so check each site.
+
+- **TechSoup.** Donated and discounted software, hardware and training for nonprofits. [www.techsoup.org](https://www.techsoup.org)
+- **Microsoft for Nonprofits.** Donated and discounted Microsoft 365 plans, which include multi-factor sign-in and security tools. [www.microsoft.com/nonprofits](https://www.microsoft.com/nonprofits)
+- **Google for Nonprofits.** Google Workspace at no cost for eligible nonprofits, with security settings and 2-step verification. [www.google.com/nonprofits](https://www.google.com/nonprofits)
+- **CISA Cyber Hygiene Services.** Free vulnerability scanning from the U.S. Cybersecurity and Infrastructure Security Agency, for eligible organizations. [www.cisa.gov/cyber-hygiene-services](https://www.cisa.gov/cyber-hygiene-services)
+- **Global Cyber Alliance Cybersecurity Toolkit.** Free step-by-step guides and tools for small organizations. [gcatoolkit.org](https://gcatoolkit.org)
 
 ## Important limits
 
